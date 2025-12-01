@@ -1,0 +1,4 @@
+pytest
+selenium
+openpyxl
+pywin32

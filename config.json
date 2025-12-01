@@ -1,0 +1,22 @@
+{
+  "paths": {
+    "output_folder": "C:/REIP",
+    "browser_path": "C:/Program Files/BraveSoftware/Brave-Browser/Application/brave.exe",
+    "excel_template": "C:/REIP/RE-IP Check List.xlsm",
+    "chromedriver_path": "drivers/chromedriver.exe",
+    "driver_path": "drivers/chromedriver.exe",
+    "toolbox_dashboard_url": "https://c-toolbox.3cis.net/dashboard"
+  },
+  "accounts": {
+    "toolbox": {
+      "username": "",
+      "password": ""
+    },
+    "cada": {
+      "username": "",
+      "password": ""
+    }
+  },
+  "debug": true,
+  "headless": false
+}

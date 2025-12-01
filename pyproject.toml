@@ -1,0 +1,11 @@
+[project]
+name = "reiptool"
+version = "0.1.0"
+description = "Tkinter-based desktop tool for RE-IP tasks"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["selenium>=4.15.2", "openpyxl>=3.1.2", "pywin32>=306"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
